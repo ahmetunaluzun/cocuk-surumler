@@ -1,7 +1,7 @@
 {
   "android": {
-    "version": "0.1.0",
-    "url": "https://github.com/ahmetunaluzun/cocuk-surumler/releases/download/v0.1.0/Cocuk-Egitim-0.1.0-arm64.apk",
-    "sha256": "ecd830c60d2a37709e3304eda9d6929110d669995912686eb5b59d2bd92512a6"
+    "version": "0.2.0",
+    "url": "https://github.com/ahmetunaluzun/cocuk-surumler/releases/download/v0.2.0/Cocuk-Egitim-0.2.0-arm64.apk",
+    "sha256": "dcf21ab4d01bd80cf3d2b45147188b36d654076f7f12f1851256bf084aae01b9"
   }
 }
